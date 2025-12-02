@@ -1,0 +1,14 @@
+{
+  "comPort": "COM2",
+  "baudRate": 115200,
+  "parity": "None",
+  "dataBits": 8,
+  "stopBits": "One",
+  "submitCommand": "start",
+  "accelScale": 16384,
+  "gyroScale": 131,
+  "useKalmanFilter": true,
+  "kalmanQ": 0.1,
+  "kalmanR": 0.1,
+  "enableRotation": true
+}
