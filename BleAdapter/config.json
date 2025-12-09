@@ -1,0 +1,10 @@
+{
+  "deviceName": "HC-06",
+  "characteristicGuid": "0000ffe1-0000-1000-8000-00805f9b34fb",
+  "comPort": "COM2",
+  "baudRate": 115200,
+  "parity": "None",
+  "dataBits": 8,
+  "stopBits": "One"
+}
+
